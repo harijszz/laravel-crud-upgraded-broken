@@ -19,7 +19,7 @@
 
         <input type="text" name="name" value="{{ $product->name }}">
         <input type="number" name="quantity" value="{{ $product->quantity }}">
-        <textarea name="content">{{ $product->description }}</textarea>
+        <textarea  name="content" value="{{ $product->description }}"></textarea>
         <input type="submit" value="Submit">
     </form>
 </x-layout>
